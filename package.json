@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"E-Mike — your phone is the mic. Create a room, share the 6-digit code, and your voice plays live on every speaker device in the room.","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"e-mike","scripts":{"start":"node server.js"},"version":"1.0.0"}

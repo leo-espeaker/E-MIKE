@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: e-mike
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/stats
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
